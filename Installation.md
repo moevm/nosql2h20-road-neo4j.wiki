@@ -1,3 +1,3 @@
-## This step includes:
-* example code of connection neo4j to python - (Installation/ExampleCode)
-* screencast (example of successful work) - (Installation/Screencast)
+## Здесь вы увидите:
+* пример кода работы с neo4j через python - (Installation/ExampleCode)
+* скринкаст (пример успешной работы) - (Installation/Screencast)
